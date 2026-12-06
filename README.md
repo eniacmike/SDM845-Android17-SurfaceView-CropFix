@@ -76,5 +76,10 @@ I QC2Comp     : [hevcD] Stats: Works: Q: 854/Done 854 | Stream: 61.99fps 15.0Mbp
 ## 作者 (Authors)
 
 - **Antigravity & eniacmike**
-## 开源协议 / License
-- “模块脚本与文档采用 MIT 协议；Release 中附带的 libgui.so 补丁文件源自 AOSP / Halcyon（Apache-2.0）”
+
+---
+
+## 开源协议 (License)
+
+- 本仓库的模块脚本与文档基于 **MIT License** 开源（详见 [LICENSE](LICENSE)）。
+- Release 中附带的 `libgui.so` 补丁文件源自 AOSP / Halcyon（采用 **Apache License 2.0**）。
