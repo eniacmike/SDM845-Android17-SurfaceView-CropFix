@@ -1,0 +1,9 @@
+#!/sbin/sh
+TMPDIR=/dev/tmp
+rm -rf $TMPDIR 2>/dev/null
+mkdir -p $TMPDIR
+unzip -o "$3" "customize.sh" "module.prop" -d $TMPDIR >&2
+[ ! -f /data/adb/magisk/util_functions.sh ] && echo "! Please install via KernelSU / ReSukiSU / Magisk Manager" && exit 1
+. /data/adb/magisk/util_functions.sh
+install_module
+exit 0

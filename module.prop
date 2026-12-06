@@ -1,0 +1,6 @@
+id=sdm845_a17_c2_crop_fix
+name=SDM845 Android 17 SurfaceView 硬解裁剪修复
+version=v1.0
+versionCode=100
+author=Antigravity & eniacmike
+description=禁用 Android 17 libgui BLASTBufferQueue 无限槽位扩展 (slotExpansion=1)，彻底根治骁龙 845 (小米8等) 32位高通 Codec2 在全机所有 SurfaceView 应用中的 128x128 画面裁剪问题。
